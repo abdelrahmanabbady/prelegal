@@ -1,0 +1,27 @@
+All legal agreement templates in this directory are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+License summary: https://creativecommons.org/licenses/by/4.0/
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution
+-----------
+The templates were created by Common Paper (https://commonpaper.com) and
+copied without modification from https://github.com/CommonPaper on 2027-01-01.
+
+File                            Source repository            Commit
+AI-Addendum.md                  AI-Addendum                  6d9b044
+BAA.md                          BAA                          5f1fd99
+CSA.md                          CSA                          3efceb0
+DPA.md                          DPA                          8cf2c3f
+design-partner-agreement.md     Design-Partner-Agreement     4e6088b
+Mutual-NDA.md                   Mutual-NDA                   0669ba4
+Mutual-NDA-coverpage.md         Mutual-NDA                   0669ba4
+Partnership-Agreement.md        Partnership-Agreement        3640c2e
+Pilot-Agreement.md              Pilot-Agreement              5e7cdd4
+psa.md                          PSA                          3fb650a
+sla.md                          SLA                          5b0e633
+Software-License-Agreement.md   Software-License-Agreement   8ea7de3
+
+If you share modified versions, CC BY 4.0 requires you to credit Common Paper,
+link to the license, and indicate that changes were made.
